@@ -1,0 +1,5 @@
+- Manage users, transactions, and refunds
+- Adjust virtual gift prices
+- Manually edit balances
+- View top-up invoices
+- Send admin emails
