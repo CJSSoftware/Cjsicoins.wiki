@@ -1,4 +1,4 @@
-##Configuration
+Configuration
 .env File Setup:
 Create a '.env' file in the backend directory and add the following environment variables:
 ```
