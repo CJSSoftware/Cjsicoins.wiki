@@ -1,0 +1,1 @@
+This Software is subject to copyright and trademark ©️ 2025 CJSGaming iCoins
