@@ -1,1 +1,0 @@
-CJSGaming iCoins is a multi-streamer platform where TikTok viewers can purchase virtual gifts that trigger commands in Minecraft. Payments are securely processed via PayPal, and streamers receive payouts directly to their PayPal accounts.
