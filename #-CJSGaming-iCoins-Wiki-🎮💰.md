@@ -1,6 +1,3 @@
-# CJSGaming iCoins Wiki 🎮💰<br/>
-Welcome to the CJSGaming iCoins Wiki! This documentation provides everything you need to set up, configure, and use the platform.
-
 ## Table of Contents<br/>
 [Overview](https://github.com/CJSSoftware/Cjsicoins/wiki/_new#overview)<br/>
 [Installation](https://github.com/CJSSoftware/Cjsicoins/wiki/_new#installation)<br/>
