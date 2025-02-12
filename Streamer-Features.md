@@ -1,0 +1,4 @@
+- Custom branding options
+- Track payout history
+- Set up TikTok integration
+- Receive automatic PayPal payouts
