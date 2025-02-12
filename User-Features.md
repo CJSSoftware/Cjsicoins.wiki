@@ -1,0 +1,4 @@
+- Buy virtual gifts with PayPal
+- Track coin balance & spending history
+- Weekly leaderboard with rewards
+- Secure login with Email/Password or Discord
