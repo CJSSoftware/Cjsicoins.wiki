@@ -1,20 +1,17 @@
 Installation
 1. Clone the Repository
-sh
-Copy
-Edit
 git clone https://github.com/yourusername/cjsicoins.git
+```
 cd cjsicoins
+```
 2. Install Dependencies
-Backend
-sh
-Copy
-Edit
+Backend:
+```
 cd backend
 npm install
-Frontend
-sh
-Copy
-Edit
+```
+Frontend:
+```
 cd frontend
 npm install
+```
