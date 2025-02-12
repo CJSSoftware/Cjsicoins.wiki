@@ -4,13 +4,12 @@ git clone https://github.com/yourusername/cjsicoins.git
 ```
 cd cjsicoins
 ```
-2. Install Dependencies
-Backend:
+2. Install Backend Dependencies:
 ```
 cd backend
 npm install
 ```
-Frontend:
+Install Frontend Dependencies:
 ```
 cd frontend
 npm install
