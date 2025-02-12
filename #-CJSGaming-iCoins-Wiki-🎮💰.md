@@ -1,3 +1,4 @@
+CJSGaming iCoins Wiki 🎮💰<br/>
 ## Table of Contents<br/>
 [Overview](https://github.com/CJSSoftware/Cjsicoins/wiki/_new#overview)<br/>
 [Installation](https://github.com/CJSSoftware/Cjsicoins/wiki/_new#installation)<br/>
