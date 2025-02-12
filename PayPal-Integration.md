@@ -1,1 +1,1 @@
-The platform uses PayPal API for secure payments. All purchases go through PayPal, and streamers are paid out via automatic withdrawals with a 5-7 business day delay.
+The platform uses PayPal API for secure payments.<br/>All purchases go through PayPal, and streamers are paid out via automatic withdrawals with a 5-7 business day delay.
