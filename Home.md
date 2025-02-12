@@ -1,4 +1,3 @@
-[About](https://github.com/CJSSoftware/Cjsicoins/wiki/_new#about)<br/>
 [Overview](https://github.com/CJSSoftware/Cjsicoins/wiki/_new#overview)<br/>
 [Installation](https://github.com/CJSSoftware/Cjsicoins/wiki/_new#installation)<br/>
 [Configuration](https://github.com/CJSSoftware/Cjsicoins/wiki/_new#configuration)<br/>
