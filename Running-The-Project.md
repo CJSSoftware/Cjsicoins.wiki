@@ -9,10 +9,7 @@ Start the Frontend:
 cd frontend
 npm start
 ```
-or if you want to Use Docker, then:
-
-in the main directory:
-open cmd:
+or if you want to Use Docker, then open cmd and run:
 ```
 docker-compose up -d
 ```
