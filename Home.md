@@ -1,4 +1,3 @@
-CJSGaming iCoins Wiki 🎮💰<br/>
 [Overview](https://github.com/CJSSoftware/Cjsicoins/wiki/_new#overview)<br/>
 [Installation](https://github.com/CJSSoftware/Cjsicoins/wiki/_new#installation)<br/>
 [Configuration](https://github.com/CJSSoftware/Cjsicoins/wiki/_new#configuration)<br/>
@@ -8,7 +7,4 @@ CJSGaming iCoins Wiki 🎮💰<br/>
 [User Features](https://github.com/CJSSoftware/Cjsicoins/wiki/_new#user-features)<br/>
 [PayPal Integration](https://github.com/CJSSoftware/Cjsicoins/wiki/_new#paypal-integration)<br/>
 [Docker Deployment](https://github.com/CJSSoftware/Cjsicoins/wiki/_new#docker-deployment)<br/>
-[Troubleshooting](https://github.com/CJSSoftware/Cjsicoins/wiki/_new#troubleshooting)<br/>
-
-## Overview<br/>
-CJSGaming iCoins is a multi-streamer platform where TikTok viewers can purchase virtual gifts that trigger commands in Minecraft. Payments are securely processed via PayPal, and streamers receive payouts directly to their PayPal accounts.
+[Troubleshooting](https://github.com/CJSSoftware/Cjsicoins/wiki/_new#troubleshooting)
